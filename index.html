@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Pickachu 💜❤️💖</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #8e44ad, #e74c3c, #ff69b4);
+        background-size: 600% 600%;
+        animation: gradientShift 15s ease infinite;
+        font-family: 'Great Vibes', cursive;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    @keyframes gradientShift {
+        0% {background-position:0% 50%;}
+        50% {background-position:100% 50%;}
+        100% {background-position:0% 50%;}
+    }
+
+    .container {
+        background: rgba(0,0,0,0.3);
+        padding: 40px;
+        border-radius: 20px;
+        max-width: 700px;
+        box-shadow: 0 0 40px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+        font-size: 3em;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 5px #000;
+    }
+
+    p {
+        font-size: 1.4em;
+        line-height: 1.6em;
+        text-shadow: 1px 1px 2px #000;
+    }
+
+    /* Floating hearts animation */
+    .heart {
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        background: red;
+        transform: rotate(45deg);
+        animation: floatHeart 6s linear infinite;
+        opacity: 0.8;
+    }
+
+    .heart::before,
+    .heart::after {
+        content: '';
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        background: red;
+        border-radius: 50%;
+    }
+
+    .heart::before { top: -10px; left: 0; }
+    .heart::after { left: 10px; top: 0; }
+
+    @keyframes floatHeart {
+        0% {transform: translateY(0) rotate(45deg); opacity: 0;}
+        50% {opacity: 1;}
+        100% {transform: translateY(-800px) rotate(45deg); opacity: 0;}
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Pickachu 💜❤️💖</h1>
+    <p>
+        My love, <br><br>
+        I just want to take a moment to tell you how deeply I see you. I see the way you care for our child, the patience you show, the sleepless nights, the gentle guidance, the laughter, the love you pour into our little world. You are an amazing mother, and every day I am in awe of your strength and your heart.<br><br>
+        Thank you for being patient with me, for understanding me even when I struggle to express myself. Thank you for your kindness, your warmth, and the way you love me, fully and without hesitation. You make me feel whole, even in ways I can’t put into words.<br><br>
+        Pickachu, I love you more than I can explain. My love for you runs deeper than I can ever express—it’s endless, unshakable, and it grows stronger every single day. I am so grateful for you, for us, and for the life we are building together.<br><br>
+        Today, and every day, I celebrate you. Thank you for being you—the incredible, loving, patient, beautiful soul that you are. I love you, deeply, completely, eternally.<br><br>
+        Forever yours,<br>
+        Baba kaKonke
+    </p>
+</div>
+
+<script>
+    // Create floating hearts
+    for(let i=0;i<30;i++){
+        let heart = document.createElement('div');
+        heart.className = 'heart';
+        heart.style.left = Math.random() * window.innerWidth + 'px';
+        heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+        heart.style.width = (10 + Math.random()*20) + 'px';
+        heart.style.height = heart.style.width;
+        document.body.appendChild(heart);
+    }
+</script>
+</body>
+</html>
